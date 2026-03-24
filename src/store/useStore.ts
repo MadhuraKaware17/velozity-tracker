@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { Task, FilterState, SortConfig, ViewType, Status, CollabUser, DragState, Notification, TaskComment } from '../types';
-import { INITIAL_TASKS, USERS } from '../data/seed';
+import { INITIAL_TASKS} from '../data/seed';
 
 interface AppState {
   tasks: Task[];

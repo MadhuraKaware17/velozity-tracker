@@ -147,7 +147,6 @@ export const KanbanBoard: React.FC = () => {
   const [ghostPos, setGhostPos] = useState({ x: 0, y: 0 });
   const [ghostWidth, setGhostWidth] = useState(240);
   const [placeholderH, setPlaceholderH] = useState(90);
-  const [snapBack, setSnapBack] = useState(false);
 
   const columnRefs = useRef<Partial<Record<Status, HTMLDivElement>>>({});
   const originalColumn = useRef<Status | null>(null);
@@ -213,8 +212,6 @@ export const KanbanBoard: React.FC = () => {
         moveTask(draggingTask.id, overColumn);
       } else {
         // Snap back animation - just restore (no movement since ghost is CSS-only)
-        setSnapBack(true);
-        setTimeout(() => setSnapBack(false), 400);
       }
 
       setDraggingTask(null);

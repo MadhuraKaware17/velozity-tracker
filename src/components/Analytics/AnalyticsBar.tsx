@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
 import { useStore } from '../../store/useStore';
-import { PRIORITY_ORDER } from '../../utils/constants';
+
 
 function Sparkline({ values, color }: { values: number[]; color: string }) {
   const max = Math.max(...values, 1);
